@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+body {
+  position: relative;          
+  background: #000;
+  min-height: 100vh;
+}
+body::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.5;
+  background: url(ghng.png) center/cover no-repeat;
+  z-index: -1;
+}
+
+header {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  padding: 20px;
+}
+.navbar {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.navbar a p {
+  color: #fff;
+  border: 1px solid #b37979;
+  border-radius: 50px;
+  padding: 4px 12px;
+  text-decoration: none;
+}
+.navbar a p:hover {
+  background: #a43919;
+  border-color: transparent;
+}
+
+.menu-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+.menu-links a {
+  color: #dac9c9;
+  font-size: 14px;
+  display: flex;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+.menu-links a:hover {
+  color: #a43919;
+}
+.menu-links .lingo a {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.menu-links .lingo span {
+  font-size: 1.3rem;
+}
+.menu-links .join-btn {
+  border: 1px solid #b37979;
+  border-radius: 4px;
+  padding: 8px 15px;
+}
+.menu-links .join-btn:hover{
+    background: #a43919;
+  border-color: transparent;
+}
+
+.form-wrapper {
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  width: 400px;
+  padding: 60px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.75);
+  transform: translate(-50%, -50%);
+}
+.form-wrapper h2 {
+  color: #a41919;
+  font-size: 2rem;
+}
+.form-wrapper form {
+  margin: 25px 0 65px;
+}
+.form-wrapper form .form-control {
+  position: relative;
+  height: 50px;
+  margin-bottom: 16px;
+}
+.form-control input {
+  height: 100%;
+  width: 100%;
+  background: #333;
+  outline: none;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  border-radius: 4px;
+  padding: 0 20px;
+}
+.form-control input:is(:focus, :valid) {
+  padding: 16px 20px 0;
+  background: #444;
+}
+.form-control label {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  color: #8c8c8c;
+  pointer-events: none;
+  font-size: 1rem;
+  transform: translateY(-50%);
+  transition: all 0.1s ease;
+}
+.form-control input:is(:focus, :valid) ~ label {
+  font-size: 0.75rem;
+  transform: translateY(-130%);
+}
+.form-wrapper form button {
+  width: 100%;
+  padding: 16px 0;
+  font-size: 1rem;
+  border: none;
+  outline: none;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+  border-radius: 4px;
+  background: #e50914;
+  margin: 25px 0 10px;
+  transition: 0.1s ease;
+}
+.form-wrapper form button:hover {
+  background: #f6121d;
+}
+.form-help {
+  display: flex;
+  justify-content: space-between;
+}
+.remember-me {
+  display: flex;
+}
+.remember-me input {
+  margin-right: 5px;
+  accent-color: #b3b3b3;
+}
+.form-help :where(label, a),
+.form-wrapper :where(label, p, small, a) {
+  color: #b3b3b3;
+}
+.form-wrapper p a {
+  color: #d32525;
+}
+.form-wrapper small {
+  display: block;
+  margin-top: 15px;
+  color: #fff(126, 57, 57);
+}
+.form-wrapper small a {
+  color: #0071eb;
+  font-size: 15px;
+  text-decoration: none;
+}
+.form-wrapper a:hover {
+  text-decoration: underline;
+}
